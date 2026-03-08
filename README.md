@@ -7,7 +7,7 @@ A compact e-paper badge project built around the ESP32-C3 SuperMini. Fully open-
 | Component | Description |
 |-----------|-------------|
 | ESP32-C3 SuperMini | Main microcontroller with Wi-Fi |
-| Waveshare 1.54" e-Paper | 200x200 resolution, 4-line SPI |
+| WeAct 1.54" e-Paper | 200x200 resolution, 4-line SPI |
 | TP4056 (USB-C, with protection) | LiPo charger |
 | LiPo 402030 3.7V 200mAh | Battery |
 
@@ -42,3 +42,8 @@ A compact e-paper badge project built around the ESP32-C3 SuperMini. Fully open-
 ## Firmware
 
 WIP
+
+## Resources
+
+WeAct github project : https://github.com/WeActStudio/WeActStudio.EpaperModule
+
