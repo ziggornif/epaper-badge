@@ -35,6 +35,10 @@ A compact e-paper badge project built around the ESP32-C3 SuperMini. Fully open-
 - TP4056 OUT+ → ESP32 5V pin
 - ESP32 3.3V regulator powers the e-paper
 
+## Schematic
+
+![schema](./assets/badge_eink.svg)
+
 ## Firmware
 
 WIP
