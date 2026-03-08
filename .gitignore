@@ -1,0 +1,15 @@
+badge_eink_backups
+*.gbl
+*.gbs
+*.gbp
+*.gbo
+*.gm1
+*.gtl
+*.gts
+*.gtp
+*.gto
+*.drl
+*.zip
+fp-info-cache
+*.kicad_prl
+
